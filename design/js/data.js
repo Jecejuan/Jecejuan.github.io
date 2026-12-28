@@ -4,6 +4,84 @@
    Artwork lives at img/<base>-540.webp (thumb) and img/<base>-1080.webp (full). */
 window.WORK = [
   {
+    "slug": "ambetas",
+    "title": "AmbeTas",
+    "kicker": "Client campaign · 9 posts",
+    "kind": "Freelance client work",
+    "layout": "feature",
+    "direction": "A trust-led health system: a deep blue-to-violet brand field, rounded checklist modules, a fixed row of certification and delivery badges, and product renders kept glossy and central so the packaging stays recognisable at feed size.",
+    "objective": "A product education campaign for an Indonesian herbal supplement, spanning benefit explainers, FAQ, POV and testimonial formats so one visual system carries across every post type.",
+    "contribution": "Layout system, typographic hierarchy, the checklist and badge components, colour direction and final artwork across the set.",
+    "items": [
+      {
+        "base": "ambetas-01",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Product hero post introducing the supplement, with a benefit checklist and trust badges"
+      },
+      {
+        "base": "ambetas-02",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Benefits post setting four of the product's stated claims beside the bottle on a blue gradient"
+      },
+      {
+        "base": "ambetas-03",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "POV-format post about discomfort from sitting too long, with a cut-out figure on violet"
+      },
+      {
+        "base": "ambetas-04",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Reasons-to-switch post pairing a five-point checklist with a glossy product render"
+      },
+      {
+        "base": "ambetas-05",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Educational post asking why the condition recurs, with a practitioner holding the product"
+      },
+      {
+        "base": "ambetas-06",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Product introduction post with a presenter, a five-point checklist and a soft violet field"
+      },
+      {
+        "base": "ambetas-07",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "FAQ post built as a question-and-answer card stack over a clinical photograph"
+      },
+      {
+        "base": "ambetas-08",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Testimonial-format post with the product held to camera and a conversational headline"
+      },
+      {
+        "base": "ambetas-09",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Symptom awareness post with four labelled consequence chips arranged around a portrait"
+      }
+    ],
+    "formats": [
+      "Instagram Post"
+    ]
+  },
+  {
     "slug": "retail",
     "title": "Seasonal Retail Campaigns",
     "kicker": "Campaign set",

@@ -42,6 +42,15 @@ ALT = {
  "Pick a Card post with illustrated tarot cards and a zodiac border",
  "Christmas flash sale story with a chequered border and a snow edge",
  "Thanksgiving cafe night story with an illustrated autumn garland"],
+"ambetas": ["Product hero post introducing the supplement, with a benefit checklist and trust badges",
+ "Benefits post setting four of the product's stated claims beside the bottle on a blue gradient",
+ "POV-format post about discomfort from sitting too long, with a cut-out figure on violet",
+ "Reasons-to-switch post pairing a five-point checklist with a glossy product render",
+ "Educational post asking why the condition recurs, with a practitioner holding the product",
+ "Product introduction post with a presenter, a five-point checklist and a soft violet field",
+ "FAQ post built as a question-and-answer card stack over a clinical photograph",
+ "Testimonial-format post with the product held to camera and a conversational headline",
+ "Symptom awareness post with four labelled consequence chips arranged around a portrait"],
 "lumea": ["Benefits post on vitamin C, with a tick list beside a close-cropped portrait",
  "Hydrating toner product post with layered display type and a stone plinth",
  "Brand voice post about consistency, shot as a mirror reflection",
@@ -71,6 +80,11 @@ ALT = {
 }
 
 COPY = [
+ dict(slug="ambetas", title="AmbeTas", kicker="Client campaign \u00b7 9 posts",
+      kind="Freelance client work", layout="feature",
+      direction="A trust-led health system: a deep blue-to-violet brand field, rounded checklist modules, a fixed row of certification and delivery badges, and product renders kept glossy and central so the packaging stays recognisable at feed size.",
+      objective="A product education campaign for an Indonesian herbal supplement, spanning benefit explainers, FAQ, POV and testimonial formats so one visual system carries across every post type.",
+      contribution="Layout system, typographic hierarchy, the checklist and badge components, colour direction and final artwork across the set."),
  dict(slug="retail", title="Seasonal Retail Campaigns", kicker="Campaign set",
       kind="VistaCreate contributor templates", layout="campaign",
       direction="High-contrast promotional typography, diagonal ribbons and framed product photography — built so a discount reads from a thumb-scroll away.",

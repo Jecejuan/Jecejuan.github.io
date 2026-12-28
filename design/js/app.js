@@ -89,7 +89,7 @@ function initNav() {
 }
 
 /* ---------- render: work ---------- */
-var LAYOUT = { campaign: "lay-campaign", grid: "lay-grid", stack: "lay-stack", story: "rail", carousel: "car-track" };
+var LAYOUT = { campaign: "lay-campaign", grid: "lay-grid", stack: "lay-stack", feature: "lay-feature", story: "rail", carousel: "car-track" };
 
 function artCard(it, coll, idx) {
   var b = el("button", "art");

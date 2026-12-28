@@ -261,6 +261,16 @@ section{position:relative}
 .lay-stack>*:nth-child(2){grid-column:span 3;margin-top:clamp(16px,3.4vw,52px)}
 .lay-stack>*:nth-child(4){margin-top:clamp(12px,2.4vw,34px)}
 
+/* feature: a descending editorial ladder — two halves, three thirds, four
+   quarters. Fills exactly for a nine-post campaign. */
+.lay-feature{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);align-items:start}
+.lay-feature>*{grid-column:span 3}
+.lay-feature>*:nth-child(-n+2){grid-column:span 6}
+.lay-feature>*:nth-child(2){margin-top:clamp(16px,3.4vw,52px)}
+.lay-feature>*:nth-child(n+3):nth-child(-n+5){grid-column:span 4}
+.lay-feature>*:nth-child(4){margin-top:clamp(12px,2.2vw,30px)}
+.lay-feature>*:nth-child(7),.lay-feature>*:nth-child(9){margin-top:clamp(10px,1.8vw,24px)}
+
 .rail{
   display:flex;gap:clamp(12px,1.6vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;
   padding-bottom:14px;margin:0 calc(var(--pad)*-1);padding-inline:var(--pad);
@@ -459,6 +469,12 @@ body.lb-open{overflow:hidden}
   .proc-arrow{display:none}
 }
 @media (max-width:780px){
+  .lay-feature{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* each base rule needs a same-or-higher specificity answer here, or its
+     span survives and items land in implicit columns */
+  .lay-feature>*:nth-child(n){grid-column:span 1;margin-top:0}
+  .lay-feature>*:nth-child(-n+2){grid-column:span 1}
+  .lay-feature>*:nth-child(n+3):nth-child(-n+5){grid-column:span 1}
   .lay-campaign{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lay-campaign>*:nth-child(1){grid-column:span 2;grid-row:auto}
   .lay-campaign>*:nth-child(n){margin-top:0}

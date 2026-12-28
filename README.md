@@ -142,7 +142,7 @@ them from three places and writes optimised copies into `design/img/`:
 | --- | --- | --- |
 | `SQ` `VT` `ST` | `~/Documents/JECE STD/PORTO VISTA` | the six VistaCreate template collections |
 | `P101` | `~/Documents/JECE STD/PERSONAL PROJECT/jecejuan` | Desain 101 |
-| `BR` | `~/Downloads/DUMMY` | the LUMÉA and DONATIN brand concepts |
+| `BR` | `~/Downloads/DUMMY` | the AmbeTas client campaign, and the LUMÉA and DONATIN brand concepts |
 
 **The `BR` folder sits in Downloads, which is not a safe long-term home.** Move it somewhere
 permanent — `~/Documents/JECE STD/PERSONAL PROJECT/` alongside the others would be consistent — and
@@ -153,7 +153,12 @@ already committed under `design/img/` keep working either way; only a rebuild wo
 
 `layout` in `data.js` picks how a collection is presented: `campaign` (one hero plus a staggered
 grid), `stack` (two halves then three thirds), `grid` (three columns with offsets), `story`
-(horizontal snap rail for 9:16 work), `carousel` (slide track with arrow controls).
+(horizontal snap rail for 9:16 work), `carousel` (slide track with arrow controls), `feature`
+(a descending ladder — two halves, three thirds, four quarters — which fills exactly for nine posts).
+
+`kind` is the work classification printed on the collection, and it must match the piece's verified
+origin: `Freelance client work`, `VistaCreate contributor templates`, or
+`Personal concept project — invented brand`. Nothing is labelled client work without confirmation.
 
 ### Themes
 
