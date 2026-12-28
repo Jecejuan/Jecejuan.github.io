@@ -27,6 +27,18 @@
   section { break-inside: auto; }
   p { margin: 0 0 5pt; }
 
+  /* Justified: the full-measure prose only (summary, role intro, bullets).
+     The label/value columns are too narrow to justify without opening rivers,
+     so they stay left-aligned, as do headings, dates and contact details.
+     Hyphenation keeps the justified word spacing even. */
+  .justify {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    hyphenate-limit-chars: 7 4 3;
+  }
+
   .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
   h3 { font-size: 10.4pt; margin: 0 0 1pt; font-weight: 700; }
   h3 .sep { font-weight: 400; }
@@ -34,7 +46,7 @@
   .where { font-size: 8.8pt; color: #4a4d58; margin: 0 0 4pt; }
   .job-intro { margin: 0 0 4pt; }
   ul { margin: 0 0 6pt; padding-left: 12pt; }
-  li { margin-bottom: 1.6pt; }
+  li { margin-bottom: 1.6pt; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
   li::marker { color: #6268FA; }
   .clients { font-size: 9pt; margin: 0; }
   .clients .k { font-weight: 700; }
@@ -80,8 +92,8 @@
   <p class="avail">Available for international remote and freelance opportunities</p>
 </header>
 
-<section><h2>Professional Summary</h2><p>Multidisciplinary creative professional working across visual leadership, video editing, motion graphics, graphic design, creative direction, content planning and visual storytelling. I manage the creative production process end to end, from initial concept development through scripting, editing and motion design to final delivery.</p>
-<p>As Visual Leader at ATAMA Creative Agency I set the visual direction for brand projects and carry it through every deliverable, coordinating directly with clients and holding visual consistency across the work. Most of my output is vertical short-form content for brand social channels, where structure and pacing determine whether a piece holds attention.</p></section>
+<section><h2>Professional Summary</h2><p class="justify">Multidisciplinary creative professional working across visual leadership, video editing, motion graphics, graphic design, creative direction, content planning and visual storytelling. I manage the creative production process end to end, from initial concept development through scripting, editing and motion design to final delivery.</p>
+<p class="justify">As Visual Leader at ATAMA Creative Agency I set the visual direction for brand projects and carry it through every deliverable, coordinating directly with clients and holding visual consistency across the work. Most of my output is vertical short-form content for brand social channels, where structure and pacing determine whether a piece holds attention.</p></section>
 
 <section><h2>Professional Experience</h2>
         <div class="job">
@@ -90,7 +102,7 @@
             <span class="dates">December 2025 – Present</span>
           </div>
           <p class="where">Indonesia</p>
-          <p class="job-intro">Manage creative projects from initial concept development to final visual delivery.</p>
+          <p class="job-intro justify">Manage creative projects from initial concept development to final visual delivery.</p>
           <ul><li>Develop creative concepts and visual directions for brand projects.</li>
 <li>Plan social media content across client channels.</li>
 <li>Develop scripts and storytelling concepts ahead of production.</li>
