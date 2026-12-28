@@ -38,18 +38,18 @@ var TOOL = {
 function initTheme() {
   var btn = $("#themer");
   if (!btn) return;
-  var set = function (t, animate) {
-    var go = function () {
-      document.documentElement.setAttribute("data-theme", t);
-      try { localStorage.setItem("jc-design-theme", t); } catch (e) {}
-      btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
-      btn.setAttribute("aria-pressed", String(t === "dark"));
-      var m = $('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "dark" ? "#0C0C0F" : "#FBFAF7");
-    };
+  var set = function (t, animate, remember) {
+    /* persist first and synchronously: a view transition runs its callback a
+       frame later, and the visitor may navigate away before it does. */
+    if (remember !== false) { try { localStorage.setItem("jc-design-theme", t); } catch (e) {} }
+    btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
+    btn.setAttribute("aria-pressed", String(t === "dark"));
+    var m = $('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "dark" ? "#0C0C0F" : "#FBFAF7");
+    var go = function () { document.documentElement.setAttribute("data-theme", t); };
     if (animate && document.startViewTransition && !reduce.matches) document.startViewTransition(go);
     else go();
   };
-  set(document.documentElement.getAttribute("data-theme") || "light", false);
+  set(document.documentElement.getAttribute("data-theme") || "light", false, false);
   btn.addEventListener("click", function () {
     set(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark", true);
   });
