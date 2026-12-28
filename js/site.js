@@ -266,6 +266,18 @@ function wireCursor() {
   }, { passive: true });
 }
 
+/* A #section link opened directly jumps before the display webfont has reflowed the
+   page, landing short of the target. Re-aim once the fonts have settled. */
+function wireHashLanding() {
+  if (!location.hash) return;
+  const land = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView({ behavior: "auto", block: "start" });
+  };
+  const fonts = document.fonts?.ready ?? Promise.resolve();
+  fonts.then(() => requestAnimationFrame(() => setTimeout(land, 80)));
+}
+
 /* ---------- boot ---------- */
 
 document.documentElement.classList.remove("no-js");
@@ -277,4 +289,5 @@ wireScroll();
 wireParallax();
 wireCursor();
 observeAnims();
+wireHashLanding();
 q("#year").textContent = new Date().getFullYear();
