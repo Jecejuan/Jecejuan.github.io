@@ -142,12 +142,11 @@ them from three places and writes optimised copies into `design/img/`:
 | --- | --- | --- |
 | `SQ` `VT` `ST` | `~/Documents/JECE STD/PORTO VISTA` | the six VistaCreate template collections |
 | `P101` | `~/Documents/JECE STD/PERSONAL PROJECT/jecejuan` | Desain 101 |
-| `BR` | `~/Downloads/DUMMY` | the AmbeTas client campaign, and the LUMÉA and DONATIN brand concepts |
+| `BR` | `~/Documents/JECE STD/PERSONAL PROJECT/brand-work` | the AmbeTas client campaign, and the LUMÉA and DONATIN brand concepts |
 
-**The `BR` folder sits in Downloads, which is not a safe long-term home.** Move it somewhere
-permanent — `~/Documents/JECE STD/PERSONAL PROJECT/` alongside the others would be consistent — and
-update the `BRANDS` path at the top of `cv-design/build_images.py` to match. The optimised copies
-already committed under `design/img/` keep working either way; only a rebuild would break.
+Source paths live at the top of `cv-design/build_images.py`. If any of those folders moves, update
+the matching constant there — the optimised copies already committed under `design/img/` keep
+serving either way, and only a rebuild would break.
 
 ### Layouts available
 

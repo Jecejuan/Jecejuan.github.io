@@ -7,9 +7,8 @@ from PIL import Image
 
 SRC = os.path.expanduser("~/Documents/JECE STD/PORTO VISTA")
 P101 = os.path.expanduser("~/Documents/JECE STD/PERSONAL PROJECT/jecejuan")
-# Own-brand concept projects (LUMEA, DONATIN). Move this folder somewhere
-# permanent and update the path here if Downloads gets cleared.
-BRANDS = os.path.expanduser("~/Downloads/DUMMY")
+# AmbeTas client campaign, plus the LUMEA and DONATIN brand concepts.
+BRANDS = os.path.expanduser("~/Documents/JECE STD/PERSONAL PROJECT/brand-work")
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "design", "img")
 
 FOLDER = {
