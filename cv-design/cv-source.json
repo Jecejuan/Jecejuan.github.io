@@ -1,0 +1,57 @@
+{
+  "name": "JUANNICO AL QODIR",
+  "headline": "Graphic Designer | Social Media Designer",
+  "contact": ["Indonesia", "nicojuan216@gmail.com", "+62 896 8078 4021"],
+  "portfolio": "https://jecejuan.github.io/design/",
+  "summary": "Graphic designer with four to five years of independent experience, specialising in social media design for Instagram posts, portrait formats and stories. I work from brief to final artwork: building layouts and typographic systems, setting colour and composition, and holding a visual direction steady across a full set of deliverables rather than a single post. My practice combines freelance design for clients with contributing reusable social media templates to VistaCreate, where commercial clarity and adaptable layouts matter as much as how a design looks. Alongside this I work as Visual Leader at ATAMA Creative Agency, where I handle visual direction, creative concept development and content planning. My poster work has taken first place in two national design competitions and second place in a third.",
+  "experience": [
+    {
+      "role": "Freelance Graphic Designer",
+      "org": "Independent \u00b7 Indonesia",
+      "dates": "Ongoing",
+      "body": "Design social media graphics and digital content for clients across a range of industries, working from a written or spoken brief through to final deliverables. Build Instagram feed posts, portrait posts, stories and carousels, along with posters and promotional layouts, keeping typography, colour and composition consistent with each client's existing brand. Handle the full process myself: interpreting the brief, developing the visual concept, sourcing or directing imagery, setting the layout, and preparing correctly sized export files for each placement.",
+      "bullets": [
+        "Social media graphics for Instagram posts, portrait posts, stories and carousels",
+        "Posters, promotional layouts and campaign-style sets of related designs",
+        "Brand-aligned visuals built to an existing colour palette and type system",
+        "Concept development from brief to final artwork and export"
+      ]
+    },
+    {
+      "role": "Template Contributor",
+      "org": "VistaCreate \u00b7 Remote",
+      "dates": "Ongoing",
+      "body": "Design reusable social media templates for the VistaCreate library, covering square Instagram posts, 1080\u00d71350 portrait posts and 1080\u00d71920 stories. Each template is built to be edited by someone else, so layouts are structured around clear visual hierarchy, consistent spacing and typography that holds up when the headline length, imagery or colour changes. Work spans retail and seasonal campaigns, food and hospitality, beauty and wellness, home services, real estate and festive content, which has built a broad commercial range across industries and visual styles.",
+      "bullets": [
+        "Adaptable layouts designed for editing, resizing and content substitution",
+        "Typography systems and visual hierarchy that survive content changes",
+        "Commercial design considerations: offers, calls to action and readability at feed size",
+        "Visual versatility across multiple industries and design directions"
+      ]
+    },
+    {
+      "role": "Visual Leader",
+      "org": "ATAMA Creative Agency \u00b7 Indonesia",
+      "dates": "December 2025 \u2013 Present",
+      "body": "Lead the visual direction of creative deliverables and keep output consistent across a team. Develop creative concepts, plan content, coordinate with clients on requirements and feedback, write and refine scripts, and schedule production so deliverables land on time. Review work for visual consistency and creative quality before it goes out.",
+      "bullets": [
+        "Visual direction and creative concept development",
+        "Content planning and production scheduling",
+        "Client coordination and script development",
+        "Visual consistency and creative quality control across collaborative deliverables"
+      ]
+    }
+  ],
+  "awards": [
+    {"place": "First Place", "title": "National Poster Design Competition \u2014 \u201cBangga Produk Lokal\u201d", "org": "Desprokreatif 16, Institut Teknologi Adhi Tama Surabaya (ITATS)", "year": "January 2022"},
+    {"place": "First Place", "title": "Men\u2019s Poster Competition \u2014 LGTP3 V Nationwide Virtual Competition", "org": "UIN Sunan Ampel Surabaya", "year": "October 2021"},
+    {"place": "Second Place", "title": "Poster Design Competition \u2014 \u201cDigitalization of Cooperative System\u201d", "org": "IT Club, IKOPIN University", "year": "2024"}
+  ],
+  "awards_secondary": [
+    {"place": "First Place", "title": "National Short Movie Competition", "org": "Universitas Muhammadiyah Purwokerto", "year": "March 2024"},
+    {"place": "Second Place", "title": "Consumer Rights Protection Education Festival", "org": "Universitas Hayam Wuruk Perbanas Surabaya & BPKN RI", "year": "August 2021"}
+  ],
+  "skills": ["Social Media Design", "Visual Communication", "Typography & Layout", "Color Theory & Composition", "Digital Template Design", "Visual Identity & Brand Consistency", "Creative Direction", "Content Strategy", "Creative Project Coordination"],
+  "software": ["Figma", "Canva", "Adobe Photoshop", "CorelDRAW", "VistaCreate", "Adobe Illustrator"],
+  "education": {"degree": "Bachelor\u2019s Degree in Islamic Elementary Education", "detail": "Sarjana Pendidikan Guru Madrasah Ibtidaiyah"}
+}

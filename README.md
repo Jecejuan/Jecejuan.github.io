@@ -81,3 +81,71 @@ contribution and description. Add an entry, drop matching `img/<id>-420.webp` an
 Each project opens in a lightbox. On GitHub Pages the Instagram player is embedded and plays in the
 page. On `claude.ai` third-party frames are blocked by that platform, so the lightbox shows the full
 cover frame plus a direct link instead. `js/site.js` detects the host and switches automatically.
+
+---
+
+## Graphic Design portfolio — `/design/`
+
+A second, separately positioned portfolio for the Graphic Designer / Social Media Designer track,
+live at **https://jecejuan.github.io/design/**. It shares the repository and the brand, but has its
+own design language, its own CV and its own URL. The Video Editor site at the root is unaffected and
+keeps working exactly as before.
+
+```
+design/index.html                                 the graphic design portfolio
+design/css/design.css                             styles (light + dark themes)
+design/js/data.js                                 the work catalogue — edit to add or change work
+design/js/profile.js                              about, experience, awards, skills, process, contact
+design/js/app.js                                  behaviour (render, theme, lightbox, motion)
+design/img/                                       optimised WebP artwork, 540w and 1080w per design
+design/Juannico-Al-Qodir-Graphic-Designer-CV.pdf  the graphic design CV
+design/Juannico-Al-Qodir-Graphic-Designer-CV.docx the same CV, editable
+cv-design/                                        build sources for the above
+```
+
+The two CVs are completely separate files on separate paths. Updating one never touches the other:
+
+| | Video Editor | Graphic Designer |
+| --- | --- | --- |
+| Site | `/` | `/design/` |
+| CV | `Juannico-Al-Qodir-CV.pdf` | `design/Juannico-Al-Qodir-Graphic-Designer-CV.pdf` |
+| Source | `../cv/cv-source.json` | `cv-design/cv-source.json` |
+
+### Updating the Graphic Designer CV
+
+Edit `cv-design/cv-source.json`, then:
+
+```bash
+python3 cv-design/build_cv.py
+git add -A && git commit -m "Update graphic design CV" && git push
+```
+
+That rebuilds both the PDF and the DOCX from the same source, so they can never disagree.
+
+### Adding or changing work
+
+`design/js/data.js` holds one entry per collection: `slug`, `title`, `kicker`, `kind` (the work
+classification shown on the site), `layout`, `direction`, `objective`, `contribution`, and an
+`items` array of `{base, w, h, format, alt}`. Drop matching `design/img/<base>-540.webp` and
+`design/img/<base>-1080.webp` beside it and the page picks it up.
+
+To re-run the whole asset pipeline from the originals (which are never modified):
+
+```bash
+python3 cv-design/build_images.py && python3 cv-design/gen_data.py
+```
+
+`cv-design/selection.json` is the list of source artworks per collection. `build_images.py` reads
+them from `~/Documents/JECE STD/PORTO VISTA` and writes optimised copies into `design/img/`.
+
+### Layouts available
+
+`layout` in `data.js` picks how a collection is presented: `campaign` (one hero plus a staggered
+grid), `stack` (two halves then three thirds), `grid` (three columns with offsets), `story`
+(horizontal snap rail for 9:16 work), `carousel` (slide track with arrow controls).
+
+### Themes
+
+Light and dark are both fully designed. The visitor's choice is stored in `localStorage` under
+`jc-design-theme`; with nothing stored the operating system preference wins. Artwork is never
+recoloured or inverted in either theme.
