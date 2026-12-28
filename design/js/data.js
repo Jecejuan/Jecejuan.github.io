@@ -354,6 +354,162 @@ window.WORK = [
     ]
   },
   {
+    "slug": "lumea",
+    "title": "LUMÉA",
+    "kicker": "Personal project · Brand concept",
+    "kind": "Personal concept project — invented brand",
+    "layout": "campaign",
+    "direction": "Quiet-luxury restraint: warm neutral grounds, a high-contrast display serif answered by an italic cut, generous negative space, and product photography lit like still life. One line — skin that speaks for itself — anchors every frame.",
+    "objective": "A complete Instagram identity for an invented skincare label: product launches, range shots, routine education and brand-voice posts that hold together as a single feed.",
+    "contribution": "Invented the brand, its name, tagline, type system, colour and art direction, then designed the full set of posts.",
+    "items": [
+      {
+        "base": "lumea-01",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Benefits post on vitamin C, with a tick list beside a close-cropped portrait"
+      },
+      {
+        "base": "lumea-02",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Hydrating toner product post with layered display type and a stone plinth"
+      },
+      {
+        "base": "lumea-03",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Brand voice post about consistency, shot as a mirror reflection"
+      },
+      {
+        "base": "lumea-04",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Full range flat lay with the four products and a two-line statement headline"
+      },
+      {
+        "base": "lumea-05",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Brand voice post set over a soft-focus skin close-up"
+      },
+      {
+        "base": "lumea-06",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Barrier moisturiser product post with an ingredient tag and price lockup"
+      },
+      {
+        "base": "lumea-07",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Routine order post numbering the five steps over a serum application shot"
+      },
+      {
+        "base": "lumea-08",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Serum product post with an oversized italic wordmark and an ingredient tag"
+      },
+      {
+        "base": "lumea-09",
+        "w": 1080,
+        "h": 1350,
+        "format": "Portrait Post 1080×1350",
+        "alt": "Starter kit post with annotated product callouts and a bundle price"
+      }
+    ],
+    "formats": [
+      "Portrait Post"
+    ]
+  },
+  {
+    "slug": "donatin",
+    "title": "DONATIN",
+    "kicker": "Personal project · Brand concept",
+    "kind": "Personal concept project — invented brand",
+    "layout": "grid",
+    "direction": "Loud, warm and appetite-driven: extruded display type with a heavy outline, a single orange brand field, and cut-out product photography that pushes past its frame.",
+    "objective": "A launch feed for an invented donut shop — offers, best sellers, process posts, a flavour poll and a grand opening — written and designed as one campaign rather than nine separate posts.",
+    "contribution": "Brand name, type treatment, colour system, the Indonesian copywriting and every post design.",
+    "items": [
+      {
+        "base": "donatin-01",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Value box promo post with a thirty-piece donut box and a large price lockup"
+      },
+      {
+        "base": "donatin-02",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Lifestyle post pairing donuts with morning coffee inside a heart-shaped light"
+      },
+      {
+        "base": "donatin-03",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Three tips for storing donuts, as a numbered list over a chocolate and nut close-up"
+      },
+      {
+        "base": "donatin-04",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Customer review post with a five-star quote card over a candid eating shot"
+      },
+      {
+        "base": "donatin-05",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Best seller of the week post placing the top three flavours on a podium"
+      },
+      {
+        "base": "donatin-06",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Flavour poll post with four labelled cards and matching ingredient icons"
+      },
+      {
+        "base": "donatin-07",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Buy five get one free opening promo built on a stacked donut tower"
+      },
+      {
+        "base": "donatin-08",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Process post on why the donuts stay light, with a handwritten checklist"
+      },
+      {
+        "base": "donatin-09",
+        "w": 1080,
+        "h": 1080,
+        "format": "Instagram Post 1080×1080",
+        "alt": "Grand opening announcement with an oversized donut and the location line"
+      }
+    ],
+    "formats": [
+      "Instagram Post"
+    ]
+  },
+  {
     "slug": "desain101",
     "title": "Desain 101",
     "kicker": "Personal project · 2 carousels",

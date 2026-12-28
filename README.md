@@ -136,7 +136,18 @@ python3 cv-design/build_images.py && python3 cv-design/gen_data.py
 ```
 
 `cv-design/selection.json` is the list of source artworks per collection. `build_images.py` reads
-them from `~/Documents/JECE STD/PORTO VISTA` and writes optimised copies into `design/img/`.
+them from three places and writes optimised copies into `design/img/`:
+
+| Prefix | Source folder | Used by |
+| --- | --- | --- |
+| `SQ` `VT` `ST` | `~/Documents/JECE STD/PORTO VISTA` | the six VistaCreate template collections |
+| `P101` | `~/Documents/JECE STD/PERSONAL PROJECT/jecejuan` | Desain 101 |
+| `BR` | `~/Downloads/DUMMY` | the LUMÉA and DONATIN brand concepts |
+
+**The `BR` folder sits in Downloads, which is not a safe long-term home.** Move it somewhere
+permanent — `~/Documents/JECE STD/PERSONAL PROJECT/` alongside the others would be consistent — and
+update the `BRANDS` path at the top of `cv-design/build_images.py` to match. The optimised copies
+already committed under `design/img/` keep working either way; only a rebuild would break.
 
 ### Layouts available
 

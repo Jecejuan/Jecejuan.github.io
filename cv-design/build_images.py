@@ -7,6 +7,9 @@ from PIL import Image
 
 SRC = os.path.expanduser("~/Documents/JECE STD/PORTO VISTA")
 P101 = os.path.expanduser("~/Documents/JECE STD/PERSONAL PROJECT/jecejuan")
+# Own-brand concept projects (LUMEA, DONATIN). Move this folder somewhere
+# permanent and update the path here if Downloads gets cleared.
+BRANDS = os.path.expanduser("~/Downloads/DUMMY")
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "design", "img")
 
 FOLDER = {
@@ -19,6 +22,8 @@ def src_path(ref):
     code, n = ref.split("-")
     if code == "P101":
         return os.path.join(P101, f"OKTOBER {n}.png")
+    if code == "BR":
+        return os.path.join(BRANDS, f"file{n}.png")
     return os.path.join(FOLDER[code], f"File {n}.jpeg")
 
 # slug -> list of source refs, in display order
